@@ -1,0 +1,39 @@
+{
+  "timezone": "Asia/Tashkent",
+  "semester_start": "2026-09-01",
+  "remind_before_minutes": 10,
+  "bells": {
+    "1": ["08:30", "10:00"],
+    "2": ["10:10", "11:40"],
+    "3": ["12:20", "13:50"],
+    "4": ["14:00", "15:30"],
+    "5": ["15:40", "17:10"]
+  },
+  "days": {
+    "monday": [
+      {"pair": 1, "subject": "Математика", "room": "201", "teacher": "Иванова А.П.", "type": "лекция"},
+      {"pair": 2, "subject": "Информатика", "room": "305", "teacher": "Петров С.В.", "type": "практика"},
+      {"pair": 3, "subject": "Физкультура", "room": "Спортзал", "week": "odd"},
+      {"pair": 3, "subject": "История", "room": "112", "teacher": "Сидорова Е.Н.", "week": "even"}
+    ],
+    "tuesday": [
+      {"pair": 2, "subject": "Английский язык", "room": "214", "teacher": "Smith J."},
+      {"pair": 3, "subject": "Программирование", "room": "305", "teacher": "Петров С.В.", "type": "лабораторная"}
+    ],
+    "wednesday": [
+      {"pair": 1, "subject": "Физика", "room": "118", "teacher": "Кузнецов Д.И."},
+      {"pair": 2, "subject": "Математика", "room": "201", "teacher": "Иванова А.П.", "type": "практика"}
+    ],
+    "thursday": [
+      {"pair": 2, "subject": "Базы данных", "room": "307", "teacher": "Орлова М.А."},
+      {"pair": 3, "subject": "Программирование", "room": "305", "teacher": "Петров С.В."},
+      {"pair": 4, "subject": "Русский язык", "room": "109", "week": "even"}
+    ],
+    "friday": [
+      {"pair": 1, "subject": "Сети", "room": "306", "teacher": "Ким Р.Т."},
+      {"pair": 2, "subject": "Английский язык", "room": "214", "teacher": "Smith J."}
+    ],
+    "saturday": [],
+    "sunday": []
+  }
+}
